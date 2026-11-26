@@ -19,3 +19,5 @@
 Androidの試験結果は[版ごとの確認記録](https://github.com/AutoDevJapan/phone-friction-control/blob/main/docs/android-verification.md)に載せています。[iOS版](https://github.com/AutoDevJapan/phone-friction-control/blob/main/docs/ios-status.md)は開発中です。
 
 設定と利用時間は端末内に保存します。広告付きの試用版が扱う情報や、保存内容を消す方法は[Android版のプライバシーについて](https://github.com/AutoDevJapan/phone-friction-control/blob/main/docs/privacy-policy-ja.md)を確認してください。
+
+PCで画面を確認したり、Androidの試用版を作ったりする方法は、[開発とテスト](https://github.com/AutoDevJapan/phone-friction-control/wiki/%E9%96%8B%E7%99%BA%E3%81%A8%E3%83%86%E3%82%B9%E3%83%88)を参照してください。
